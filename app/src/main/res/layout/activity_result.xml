@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".result">
+
+    <ImageView
+        android:src="@drawable/quiz_bg"
+        android:scaleType="centerCrop"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:text="Hello World!"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="#D1000000"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+    <androidx.cardview.widget.CardView
+        android:layout_margin="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="179dp"
+        app:cardCornerRadius="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:paddingStart="15dp"
+                android:textSize="16sp"
+                android:background="#B6AB4E"
+                android:textColor="@color/black"
+                android:id="@+id/total"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:fontFamily="@font/aldrich"
+                android:textAlignment="center"
+                android:paddingTop="20dp"
+                android:text="Total : 20"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                />
+            <TextView
+                android:paddingStart="15dp"
+                android:textSize="16sp"
+                android:background="#49B3C1"
+                android:textColor="@color/black"
+                android:id="@+id/totalCorrect"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:fontFamily="@font/aldrich"
+                android:textAlignment="center"
+                android:paddingTop="20dp"
+                android:text="Correct : 20"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                />
+            <TextView
+                android:paddingStart="15dp"
+                android:textSize="16sp"
+                android:background="#D79767"
+                android:textColor="@color/black"
+                android:id="@+id/totalinCorrect"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:fontFamily="@font/aldrich"
+                android:textAlignment="center"
+                android:paddingTop="20dp"
+                android:text="Incorrect : 20"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>
